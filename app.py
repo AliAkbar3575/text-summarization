@@ -19,8 +19,17 @@ st.markdown(
         padding: 1.5rem;
         margin-top: 1rem;
         border-left: 4px solid #4f46e5;
+        color: #111827;
+        font-size: 1rem;
+        line-height: 1.6;
     }
     .output-card p { margin: 0; }
+    @media (prefers-color-scheme: dark) {
+        .output-card {
+            background: #262730;
+            color: #fafafa;
+        }
+    }
     </style>
     """,
     unsafe_allow_html=True,
